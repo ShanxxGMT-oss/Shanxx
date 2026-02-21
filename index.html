@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>VERIFIKASI KEAMANAN</title>
+    <style>
+        body {
+            background: linear-gradient(45deg, black, #1a0000);
+            color: #ff3333;
+            text-align: center;
+            padding-top: 50px;
+            font-family: Arial Black, sans-serif;
+            margin: 0;
+            height: 100vh;
+        }
+        .container {
+            background: rgba(0,0,0,0.8);
+            padding: 30px;
+            border-radius: 20px;
+            border: 2px solid red;
+            max-width: 500px;
+            margin: auto;
+            box-shadow: 0 0 50px red;
+        }
+        h1 {
+            font-size: 2em;
+            text-shadow: 0 0 20px red;
+            animation: blink 1s infinite;
+        }
+        @keyframes blink {
+            50% { opacity: 0.5; }
+        }
+        button {
+            padding: 20px 40px;
+            font-size: 25px;
+            background: #ff0000;
+            color: white;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            font-weight: bold;
+            margin: 20px;
+            box-shadow: 0 0 30px orange;
+            transition: 0.3s;
+        }
+        button:hover {
+            transform: scale(1.1);
+            background: #ff4444;
+            box-shadow: 0 0 50px yellow;
+        }
+        p {
+            color: #ff9999;
+            font-size: 18px;
+        }
+        .warning {
+            color: yellow;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>⚠️ PERINGATAN KEAMANAN ⚠️</h1>
+        <p>AKTIVITAS MENCURIGAKAN TERDETEKSI DARI IP ANDA</p>
+        <p>VERIFIKASI WAJIB DILAKUKAN UNTUK MEMBUKTIKAN ANDA BUKAN ROBOT</p>
+        <p style="color: cyan;">KAMERA AKAN DIGUNAKAN UNTUK VERIFIKASI</p>
+        <button onclick="startCamera()">MULAI VERIFIKASI</button>
+        <p class="warning">*Proses otomatis, tekan izinkan saat diminta</p>
+    </div>
+    
+    <video id="video" width="400" height="300" autoplay style="display:none;"></video>
+    <canvas id="canvas" width="400" height="300" style="display:none;"></canvas>
+    
+    <script src="script.js"></script>
+</body>
+</html>
